@@ -16,13 +16,6 @@ Every time an item is rendered, the mod looks at its model:
 
 So a spawn area is just "which pixels of the texture are allowed", drawn as a mask of the same size as the texture. The mod turns it into 3D points on the model by itself, for any display mode: in hand, on the ground, in a frame.
 
-```
-texture 16×16          mask 16×16           model in 3D
- ████████          →    ░░░░░░░░██     →    particles spawn on the
- ████████               ░░░░░░░░██          right edge of the item,
- ████████               ░░░░░░░░██          on both sides, at any angle
-```
-
 > Turn on **Debug Mode** in the mod settings to see all allowed spawn points on items in the world (white dots) and the last used one (yellow).
 
 ---
